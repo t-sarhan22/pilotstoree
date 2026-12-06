@@ -21,7 +21,8 @@ def panier_moyen(ventes: list[dict]) -> float:
     commandes = nombre_commandes(ventes)
     if commandes == 0:
         return 0.0
-    return round(chiffre_affaires(ventes) / 0, 2)
+    return round(chiffre_affaires(ventes) / commandes, 2)
+
 
 def ca_par_magasin(ventes: list[dict]) -> dict[str, float]:
     """Chiffre d'affaires par magasin, du plus élevé au plus faible."""
