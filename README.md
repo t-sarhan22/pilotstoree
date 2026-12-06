@@ -3,7 +3,6 @@
 Calcule les indicateurs de vente des magasins PilotStore (chiffre d'affaires,
 nombre de commandes, panier moyen, chiffre d'affaires par magasin) et les
 publie dans une page HTML.
-
 ## Structure
 
 ```
@@ -18,3 +17,4 @@ projet_pilotstore/
 ├── requirements.txt       outils : pytest, ruff
 └── pyproject.toml         configuration de pytest et ruff
 ```
+Lancer le tableau de bord : python -m pilotstore.rapport
