@@ -1,0 +1,59 @@
+# =====================================================================
+#  Pipeline CI de PilotStore (étape 2.1 du TP)
+#  Sur GitHub : Add file > Create new file > .github/workflows/pipeline.yml
+# =====================================================================
+
+# Nom du workflow, affiché dans l'onglet « Actions » de GitHub
+name: Pipeline PilotStore
+
+# QUAND le workflow se déclenche
+on:
+  push:
+    branches: [main]        # à chaque push sur la branche main
+  pull_request:
+    branches: [main]        # à chaque pull request vers main
+
+# CE QUE le workflow exécute : une liste de jobs
+jobs:
+
+  # ---------- Job 1 : vérifier le style du code avec ruff ----------
+  lint:
+    name: Vérifier le style (ruff)
+    runs-on: ubuntu-latest  # machine Linux fournie par GitHub, neuve à chaque exécution
+    steps:
+      # 1. Copier le code du dépôt sur la machine (elle est vide au départ)
+      - name: Récupérer le code
+        uses: actions/checkout@v6
+
+      # 2. Installer Python (une « action » toute faite, publiée par GitHub)
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # 3. Installer l'outil, puis le lancer (run = commande de terminal)
+      - name: Installer ruff
+        run: pip install ruff
+
+      - name: Lancer ruff
+        run: ruff check .   # si ruff trouve une erreur, le job échoue (rouge)
+
+  # ---------- Job 2 : lancer les tests avec pytest ----------
+  test:
+    name: Lancer les tests (pytest)
+    needs: lint             # démarre seulement si le job lint a réussi
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v6
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Lancer les tests
+        run: pytest -v      # -v affiche le nom et le résultat de chaque test
