@@ -1,0 +1,3 @@
+# Outils de qualité utilisés en local et dans la pipeline CI
+pytest>=8
+ruff>=0.6

@@ -1,0 +1,15 @@
+# Rapport généré par la pipeline (ne pas versionner)
+public/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Caches des outils
+.pytest_cache/
+.ruff_cache/
+
+# Secrets et fichiers système
+.env
+.DS_Store

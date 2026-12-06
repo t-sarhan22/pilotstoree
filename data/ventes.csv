@@ -1,0 +1,197 @@
+id_commande,date,magasin,produit,quantite,prix_unitaire
+C0001,2026-01-24,Lyon Part-Dieu,Câble USB-C,1,12.90
+C0001,2026-01-24,Lyon Part-Dieu,Casque audio,3,79.90
+C0002,2026-03-20,Paris Bastille,Webcam,1,59.90
+C0003,2026-03-01,Paris Bastille,Casque audio,1,79.90
+C0003,2026-03-01,Paris Bastille,Casque audio,3,79.90
+C0004,2026-03-18,Lyon Part-Dieu,Clavier,3,49.90
+C0005,2026-03-19,Bordeaux Lac,Écran 27 pouces,1,229.00
+C0005,2026-03-19,Bordeaux Lac,Clavier,1,49.90
+C0006,2026-01-22,Lille Centre,Écran 27 pouces,1,229.00
+C0007,2026-03-19,Lille Centre,Webcam,1,59.90
+C0008,2026-03-19,Paris Bastille,Clavier,1,49.90
+C0008,2026-03-19,Paris Bastille,Casque audio,3,79.90
+C0008,2026-03-19,Paris Bastille,Câble USB-C,1,12.90
+C0009,2026-03-25,Lille Centre,Écran 27 pouces,3,229.00
+C0010,2026-02-14,Lyon Part-Dieu,Webcam,2,59.90
+C0010,2026-02-14,Lyon Part-Dieu,Souris,1,24.90
+C0011,2026-01-28,Paris Bastille,Enceinte,1,99.00
+C0011,2026-01-28,Paris Bastille,Casque audio,3,79.90
+C0011,2026-01-28,Paris Bastille,Souris,3,24.90
+C0012,2026-02-17,Lyon Part-Dieu,Écran 27 pouces,1,229.00
+C0012,2026-02-17,Lyon Part-Dieu,Webcam,1,59.90
+C0012,2026-02-17,Lyon Part-Dieu,Casque audio,3,79.90
+C0013,2026-02-17,Lyon Part-Dieu,Écran 27 pouces,2,229.00
+C0014,2026-01-14,Paris Bastille,Webcam,1,59.90
+C0014,2026-01-14,Paris Bastille,Souris,1,24.90
+C0015,2026-03-20,Lille Centre,Casque audio,1,79.90
+C0015,2026-03-20,Lille Centre,Souris,2,24.90
+C0016,2026-01-13,Lille Centre,Câble USB-C,1,12.90
+C0017,2026-03-03,Lille Centre,Câble USB-C,2,12.90
+C0018,2026-02-18,Bordeaux Lac,Écran 27 pouces,1,229.00
+C0019,2026-01-19,Paris Bastille,Casque audio,1,79.90
+C0019,2026-01-19,Paris Bastille,Enceinte,1,99.00
+C0020,2026-02-05,Paris Bastille,Écran 27 pouces,2,229.00
+C0020,2026-02-05,Paris Bastille,Casque audio,1,79.90
+C0021,2026-03-16,Lyon Part-Dieu,Clavier,2,49.90
+C0022,2026-02-09,Nantes Atlantis,Écran 27 pouces,1,229.00
+C0022,2026-02-09,Nantes Atlantis,Câble USB-C,2,12.90
+C0022,2026-02-09,Nantes Atlantis,Clavier,1,49.90
+C0023,2026-01-24,Paris Bastille,Câble USB-C,1,12.90
+C0024,2026-03-21,Paris Bastille,Souris,1,24.90
+C0025,2026-02-27,Paris Bastille,Souris,3,24.90
+C0025,2026-02-27,Paris Bastille,Webcam,1,59.90
+C0026,2026-03-11,Bordeaux Lac,Câble USB-C,1,12.90
+C0026,2026-03-11,Bordeaux Lac,Écran 27 pouces,3,229.00
+C0027,2026-02-25,Lyon Part-Dieu,Casque audio,2,79.90
+C0027,2026-02-25,Lyon Part-Dieu,Câble USB-C,2,12.90
+C0028,2026-01-13,Paris Bastille,Écran 27 pouces,1,229.00
+C0029,2026-03-22,Paris Bastille,Casque audio,1,79.90
+C0030,2026-03-14,Lille Centre,Souris,3,24.90
+C0031,2026-01-31,Paris Bastille,Écran 27 pouces,1,229.00
+C0031,2026-01-31,Paris Bastille,Câble USB-C,1,12.90
+C0032,2026-03-23,Bordeaux Lac,Écran 27 pouces,1,229.00
+C0033,2026-03-08,Paris Bastille,Écran 27 pouces,2,229.00
+C0033,2026-03-08,Paris Bastille,Souris,1,24.90
+C0034,2026-02-17,Paris Bastille,Souris,2,24.90
+C0034,2026-02-17,Paris Bastille,Enceinte,1,99.00
+C0034,2026-02-17,Paris Bastille,Webcam,1,59.90
+C0035,2026-03-13,Paris Bastille,Clavier,3,49.90
+C0036,2026-03-13,Bordeaux Lac,Câble USB-C,1,12.90
+C0037,2026-02-07,Lille Centre,Souris,1,24.90
+C0037,2026-02-07,Lille Centre,Souris,1,24.90
+C0038,2026-03-10,Lille Centre,Câble USB-C,1,12.90
+C0039,2026-01-29,Lille Centre,Enceinte,2,99.00
+C0040,2026-02-03,Nantes Atlantis,Webcam,2,59.90
+C0041,2026-01-08,Lyon Part-Dieu,Enceinte,1,99.00
+C0042,2026-01-29,Lyon Part-Dieu,Webcam,1,59.90
+C0042,2026-01-29,Lyon Part-Dieu,Écran 27 pouces,1,229.00
+C0042,2026-01-29,Lyon Part-Dieu,Souris,1,24.90
+C0043,2026-02-03,Paris Bastille,Clavier,1,49.90
+C0043,2026-02-03,Paris Bastille,Clavier,2,49.90
+C0044,2026-03-24,Lille Centre,Écran 27 pouces,1,229.00
+C0045,2026-01-15,Nantes Atlantis,Casque audio,2,79.90
+C0045,2026-01-15,Nantes Atlantis,Enceinte,1,99.00
+C0045,2026-01-15,Nantes Atlantis,Écran 27 pouces,1,229.00
+C0046,2026-02-16,Lyon Part-Dieu,Enceinte,2,99.00
+C0047,2026-01-15,Lyon Part-Dieu,Clavier,1,49.90
+C0047,2026-01-15,Lyon Part-Dieu,Clavier,1,49.90
+C0047,2026-01-15,Lyon Part-Dieu,Clavier,3,49.90
+C0048,2026-01-23,Bordeaux Lac,Enceinte,3,99.00
+C0048,2026-01-23,Bordeaux Lac,Écran 27 pouces,1,229.00
+C0049,2026-03-16,Paris Bastille,Casque audio,1,79.90
+C0050,2026-01-18,Nantes Atlantis,Câble USB-C,1,12.90
+C0050,2026-01-18,Nantes Atlantis,Écran 27 pouces,1,229.00
+C0051,2026-02-01,Nantes Atlantis,Souris,1,24.90
+C0052,2026-02-04,Paris Bastille,Souris,1,24.90
+C0052,2026-02-04,Paris Bastille,Webcam,2,59.90
+C0053,2026-01-12,Nantes Atlantis,Souris,2,24.90
+C0053,2026-01-12,Nantes Atlantis,Câble USB-C,3,12.90
+C0053,2026-01-12,Nantes Atlantis,Enceinte,3,99.00
+C0054,2026-03-10,Lyon Part-Dieu,Webcam,1,59.90
+C0055,2026-01-07,Lyon Part-Dieu,Enceinte,1,99.00
+C0055,2026-01-07,Lyon Part-Dieu,Webcam,1,59.90
+C0056,2026-01-24,Nantes Atlantis,Clavier,2,49.90
+C0057,2026-01-20,Lille Centre,Casque audio,1,79.90
+C0057,2026-01-20,Lille Centre,Câble USB-C,3,12.90
+C0058,2026-03-07,Lille Centre,Webcam,1,59.90
+C0059,2026-02-09,Paris Bastille,Enceinte,1,99.00
+C0060,2026-03-17,Lyon Part-Dieu,Enceinte,1,99.00
+C0061,2026-03-24,Lyon Part-Dieu,Webcam,3,59.90
+C0061,2026-03-24,Lyon Part-Dieu,Clavier,1,49.90
+C0062,2026-03-14,Lyon Part-Dieu,Webcam,1,59.90
+C0062,2026-03-14,Lyon Part-Dieu,Câble USB-C,3,12.90
+C0063,2026-02-07,Nantes Atlantis,Clavier,2,49.90
+C0063,2026-02-07,Nantes Atlantis,Clavier,2,49.90
+C0064,2026-03-02,Paris Bastille,Casque audio,1,79.90
+C0065,2026-02-01,Lyon Part-Dieu,Souris,1,24.90
+C0065,2026-02-01,Lyon Part-Dieu,Enceinte,1,99.00
+C0065,2026-02-01,Lyon Part-Dieu,Câble USB-C,1,12.90
+C0066,2026-01-22,Paris Bastille,Clavier,1,49.90
+C0066,2026-01-22,Paris Bastille,Écran 27 pouces,2,229.00
+C0067,2026-02-02,Paris Bastille,Câble USB-C,2,12.90
+C0068,2026-02-25,Bordeaux Lac,Écran 27 pouces,1,229.00
+C0069,2026-01-16,Lyon Part-Dieu,Souris,1,24.90
+C0069,2026-01-16,Lyon Part-Dieu,Souris,3,24.90
+C0069,2026-01-16,Lyon Part-Dieu,Écran 27 pouces,2,229.00
+C0070,2026-02-23,Lille Centre,Webcam,3,59.90
+C0071,2026-01-13,Lyon Part-Dieu,Enceinte,1,99.00
+C0072,2026-01-18,Bordeaux Lac,Souris,1,24.90
+C0073,2026-01-28,Paris Bastille,Enceinte,1,99.00
+C0074,2026-02-07,Nantes Atlantis,Clavier,3,49.90
+C0074,2026-02-07,Nantes Atlantis,Webcam,3,59.90
+C0075,2026-02-15,Lyon Part-Dieu,Souris,1,24.90
+C0076,2026-01-28,Nantes Atlantis,Casque audio,1,79.90
+C0076,2026-01-28,Nantes Atlantis,Casque audio,1,79.90
+C0077,2026-01-15,Nantes Atlantis,Enceinte,1,99.00
+C0077,2026-01-15,Nantes Atlantis,Casque audio,1,79.90
+C0078,2026-03-04,Nantes Atlantis,Souris,3,24.90
+C0079,2026-02-08,Lyon Part-Dieu,Clavier,1,49.90
+C0079,2026-02-08,Lyon Part-Dieu,Webcam,1,59.90
+C0080,2026-01-25,Bordeaux Lac,Casque audio,1,79.90
+C0081,2026-02-13,Paris Bastille,Souris,3,24.90
+C0081,2026-02-13,Paris Bastille,Enceinte,1,99.00
+C0081,2026-02-13,Paris Bastille,Souris,2,24.90
+C0082,2026-01-27,Lyon Part-Dieu,Souris,1,24.90
+C0083,2026-01-09,Bordeaux Lac,Casque audio,3,79.90
+C0084,2026-01-29,Lille Centre,Écran 27 pouces,1,229.00
+C0084,2026-01-29,Lille Centre,Écran 27 pouces,1,229.00
+C0085,2026-03-01,Lille Centre,Écran 27 pouces,3,229.00
+C0085,2026-03-01,Lille Centre,Enceinte,2,99.00
+C0085,2026-03-01,Lille Centre,Webcam,1,59.90
+C0086,2026-02-03,Lille Centre,Clavier,1,49.90
+C0087,2026-02-18,Lyon Part-Dieu,Enceinte,1,99.00
+C0088,2026-03-26,Paris Bastille,Souris,2,24.90
+C0088,2026-03-26,Paris Bastille,Clavier,1,49.90
+C0088,2026-03-26,Paris Bastille,Casque audio,2,79.90
+C0089,2026-02-10,Nantes Atlantis,Clavier,1,49.90
+C0089,2026-02-10,Nantes Atlantis,Casque audio,2,79.90
+C0090,2026-02-08,Paris Bastille,Casque audio,1,79.90
+C0090,2026-02-08,Paris Bastille,Souris,1,24.90
+C0091,2026-03-16,Bordeaux Lac,Clavier,1,49.90
+C0092,2026-02-13,Bordeaux Lac,Souris,1,24.90
+C0093,2026-02-22,Paris Bastille,Écran 27 pouces,1,229.00
+C0094,2026-01-30,Lyon Part-Dieu,Webcam,1,59.90
+C0095,2026-01-16,Paris Bastille,Écran 27 pouces,3,229.00
+C0096,2026-01-07,Paris Bastille,Souris,1,24.90
+C0097,2026-03-13,Paris Bastille,Câble USB-C,3,12.90
+C0098,2026-02-15,Lyon Part-Dieu,Écran 27 pouces,1,229.00
+C0098,2026-02-15,Lyon Part-Dieu,Souris,3,24.90
+C0098,2026-02-15,Lyon Part-Dieu,Câble USB-C,1,12.90
+C0099,2026-03-11,Paris Bastille,Écran 27 pouces,3,229.00
+C0099,2026-03-11,Paris Bastille,Clavier,3,49.90
+C0099,2026-03-11,Paris Bastille,Enceinte,3,99.00
+C0100,2026-01-07,Lille Centre,Webcam,1,59.90
+C0100,2026-01-07,Lille Centre,Casque audio,1,79.90
+C0100,2026-01-07,Lille Centre,Casque audio,1,79.90
+C0101,2026-01-18,Lille Centre,Enceinte,2,99.00
+C0101,2026-01-18,Lille Centre,Webcam,1,59.90
+C0102,2026-03-26,Lille Centre,Câble USB-C,1,12.90
+C0102,2026-03-26,Lille Centre,Écran 27 pouces,1,229.00
+C0103,2026-01-13,Paris Bastille,Webcam,3,59.90
+C0103,2026-01-13,Paris Bastille,Casque audio,3,79.90
+C0103,2026-01-13,Paris Bastille,Casque audio,2,79.90
+C0104,2026-01-14,Paris Bastille,Clavier,1,49.90
+C0105,2026-03-04,Paris Bastille,Enceinte,2,99.00
+C0105,2026-03-04,Paris Bastille,Casque audio,2,79.90
+C0106,2026-02-10,Bordeaux Lac,Webcam,1,59.90
+C0107,2026-01-23,Paris Bastille,Souris,1,24.90
+C0108,2026-01-22,Lille Centre,Écran 27 pouces,1,229.00
+C0109,2026-01-17,Lyon Part-Dieu,Clavier,2,49.90
+C0109,2026-01-17,Lyon Part-Dieu,Souris,3,24.90
+C0109,2026-01-17,Lyon Part-Dieu,Souris,2,24.90
+C0110,2026-01-20,Lyon Part-Dieu,Clavier,1,49.90
+C0110,2026-01-20,Lyon Part-Dieu,Casque audio,2,79.90
+C0111,2026-03-04,Paris Bastille,Enceinte,3,99.00
+C0112,2026-03-03,Bordeaux Lac,Écran 27 pouces,1,229.00
+C0113,2026-01-31,Bordeaux Lac,Webcam,1,59.90
+C0114,2026-03-13,Paris Bastille,Souris,1,24.90
+C0115,2026-03-26,Lille Centre,Souris,1,24.90
+C0115,2026-03-26,Lille Centre,Câble USB-C,1,12.90
+C0116,2026-03-08,Paris Bastille,Casque audio,1,79.90
+C0116,2026-03-08,Paris Bastille,Casque audio,2,79.90
+C0117,2026-02-25,Lille Centre,Câble USB-C,1,12.90
+C0118,2026-02-22,Lyon Part-Dieu,Casque audio,1,79.90
+C0119,2026-02-17,Paris Bastille,Casque audio,1,79.90
+C0119,2026-02-17,Paris Bastille,Câble USB-C,1,12.90
+C0120,2026-02-11,Bordeaux Lac,Souris,1,24.90

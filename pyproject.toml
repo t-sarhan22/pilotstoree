@@ -1,0 +1,16 @@
+[project]
+name = "pilotstore"
+version = "1.0.0"
+description = "Indicateurs de vente pour les tableaux de bord PilotStore"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+# Les tests importent le package pilotstore depuis la racine du projet
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
